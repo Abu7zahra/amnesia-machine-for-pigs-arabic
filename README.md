@@ -23,7 +23,7 @@
 *(ملاحظة: التعريب يحل محل خانة اللغة الإنجليزية `English` داخل اللعبة).*
 
 ## الحقوق والتراخيص
-- **تعريب وإعداد النسخة العربية:** `ABUZAHRA`
-- **النظام والأدوات:** `V7dt / axxx503` — [Arabic Game Localization V5](https://github.com/axxx503/Arabic-localization-game)
-- **الخطوط:** `Tajawal-Medium` و`Marhey` (مرخّصة بموجب **SIL Open Font License 1.1** — راجع `OFL_Tajawal.txt` و`OFL_Marhey.txt`).
-- **الاستخدام:** مجاني وغير تجاري؛ يُمنع الاستخدام التجاري دون إذن مسبق واتفاق مع صاحب النظام (`V7dt / axxx503`).
+- **تعريب وإعداد:** `ABUZAHRA`
+- **الاستخدام:** مجاني بالكامل وغير تجاري.
+- **بمساعدة نظام:** `V7dt / axxx503` ([Arabic Game Localization V5](https://github.com/axxx503/Arabic-localization-game))
+- **الخطوط:** `Tajawal` و`Marhey` (SIL OFL 1.1).
